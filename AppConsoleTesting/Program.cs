@@ -1,9 +1,9 @@
 ﻿
 // See https://aka.ms/new-console-template for more information
-using System;
-
 Console.WriteLine("Hello, World!");
 
 Console.WriteLine("Esto es una prueba de git v1");
 
 Console.WriteLine("Esto es una prueba de git v2");
+
+Console.WriteLine("Leidy Maryuri Rodriguez JImenez");
